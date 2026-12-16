@@ -51,18 +51,17 @@ li {
   list-style-type: none;
 }
 
-.logo,
-.book-btn {
+.logo, .book-btn{
   flex-grow: 1;
   text-align: center;
 }
 
-.menu {
+.menu{
   flex-grow: 3;
   justify-items: center;
 }
 
-.menu ul {
+.menu ul{
   display: flex;
   flex-direction: row;
   justify-content: center;
@@ -100,6 +99,30 @@ li {
   font-size: 12px;
 }
 
+.features{
+  background-color: #E8E4D9;
+  height: auto;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.features-box{
+  width: 15%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 20px 0;
+}
+
+.features-box i{
+  font-size: 30px;
+}
+
+.features-text{
+  display: flex;
+  flex-direction: column;
+}
+
 @media (width<768px) {
   nav {
     flex-direction: column;
@@ -125,5 +148,16 @@ li {
 
   .hero-caption{
     width: 100%;
+  }
+
+  .features{
+    flex-direction: column;
+    height: auto;
+    padding: 15px 0;
+  }
+
+  .features-box{
+    width: 100%;
+    padding-left: 20px;
   }
 }
