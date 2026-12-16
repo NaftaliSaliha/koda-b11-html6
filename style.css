@@ -159,6 +159,44 @@ li {
   margin-top: 20px;
 }
 
+.services{
+  background-color: #DFDBCF;
+  text-align: center;
+  padding: 20px 0;
+}
+
+.services h2{
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.services hr{
+  width: 5%;
+  border: 1px solid #191513;
+  margin-bottom: 50px;
+}
+
+.serv-container{
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.serv-box{
+  width: 10%;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.serv-box i{
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.services p{
+  margin: 0;
+}
+
 @media (width<768px) {
   nav {
     flex-direction: column;
@@ -203,5 +241,13 @@ li {
 
   .about-img{
     display: none;
+  }
+
+  .serv-container{
+    flex-direction: column;
+  }
+  
+  .serv-box{
+    width: 100%;
   }
 }
