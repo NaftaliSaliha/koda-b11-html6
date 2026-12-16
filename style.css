@@ -3,12 +3,23 @@ body {
   color: #191513;
 }
 
-header{
+a{
+  text-decoration: none;
+}
+
+.brown-btn a{
+  padding: 12px 25px;
+  background-color: #6F6647;
+  color: #DDD8C5;
+  border-radius: 5px;
+}
+
+header {
   background-color: #DDD8C5;
   color: #72694A;
   letter-spacing: 2px;
   text-align: center;
-  padding: 10px;
+  padding: 8px;
 }
 
 nav {
@@ -16,24 +27,23 @@ nav {
   display: flex;
   flex-direction: row;
   align-items: center;
-  height: 100px;
+  height: 90px;
 }
 
-nav h1{
+nav h1 {
   font-size: 30px;
   letter-spacing: 5px;
   margin: 0;
 }
 
-nav span{
+nav span {
   letter-spacing: 2px;
   font-size: 10px;
   display: block;
 }
 
-nav a{
+nav a {
   margin: 0;
-  text-decoration: none;
   color: #191513;
 }
 
@@ -41,17 +51,18 @@ li {
   list-style-type: none;
 }
 
-.logo, .book-btn{
+.logo,
+.book-btn {
   flex-grow: 1;
   text-align: center;
 }
 
-.menu{
+.menu {
   flex-grow: 3;
   justify-items: center;
 }
 
-.menu ul{
+.menu ul {
   display: flex;
   flex-direction: row;
   justify-content: center;
@@ -60,12 +71,33 @@ li {
   padding-left: 0;
 }
 
-.book-btn a {
-  padding: 12px 25px;
-  background-color: #6F6647;
-  color: #DDD8C5;
-  border-radius: 5px;
-  text-decoration: none;
+.hero {
+  height: 560px;
+  background-image: url(img/yoga.jpg);
+  background-size: cover;
+  background-position-y: 30%;
+  color: white;
+  display: flex;
+  align-items: center;
+}
+
+.hero-caption{
+  width: 35%;
+  margin: 0 5%;
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+}
+
+.hero-caption h2{
+  font-size: 50px;
+  margin: 0;
+}
+
+.hero-caption a{
+  font-size: 12px;
 }
 
 @media (width<768px) {
@@ -75,7 +107,9 @@ li {
     padding: 20px 0;
   }
 
-  .logo, .menu, .book-btn {
+  .logo,
+  .menu,
+  .book-btn {
     flex-grow: 0;
   }
 
@@ -87,5 +121,9 @@ li {
 
   .book-btn {
     margin: 15px 0;
+  }
+
+  .hero-caption{
+    width: 100%;
   }
 }
