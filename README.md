@@ -1,5 +1,5 @@
 # Responsive Navigation
-A simple project to demonstrate responsive navigation using HTML and CSS.
+A project to demonstrate how to use display flex in css to help make a responsive design.
 
 ## Screenshots
-![responsive-nav](responsive-nav.gif)
+![full-page](img/full-index.png)
