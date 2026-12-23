@@ -4,5 +4,7 @@ A project to demonstrate how to use display flex in css to help make a responsiv
 ## Screenshots
 1. Full Page
 ![full-page](img/full-index.png)
-2. Inspiration
+2. Recording
+![responsive](img/responsive.gif)
+3. Inspiration
 ![inspiration](img/inspiration.jpg)
